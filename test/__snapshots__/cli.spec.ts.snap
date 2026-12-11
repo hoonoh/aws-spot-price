@@ -256,7 +256,7 @@ Options:
                 "ap-southeast-6", "ap-southeast-7", "ca-central-1", "ca-west-1",
        "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1", "eu-south-2",
           "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-                                      "me-south-1", "mx-central-1", "sa-east-1"]
+                         "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1"]
   -i, --instanceType        EC2 type
            [array] [choices: "a1.medium", "a1.large", "a1.xlarge", "a1.2xlarge",
         "a1.4xlarge", "a1.metal", "t1.micro", "t2.nano", "t2.micro", "t2.small",
@@ -574,19 +574,19 @@ Options:
        "g6.48xlarge", "g6e.xlarge", "g6e.2xlarge", "g6e.4xlarge", "g6e.8xlarge",
     "g6e.12xlarge", "g6e.16xlarge", "g6e.24xlarge", "g6e.48xlarge", "g6f.large",
          "g6f.xlarge", "g6f.2xlarge", "g6f.4xlarge", "g7.2xlarge", "g7.4xlarge",
-       "g7.8xlarge", "g7.12xlarge", "g7.24xlarge", "g7.48xlarge", "g7e.2xlarge",
-   "g7e.4xlarge", "g7e.8xlarge", "g7e.12xlarge", "g7e.24xlarge", "g7e.48xlarge",
-    "gr6.4xlarge", "gr6.8xlarge", "gr6f.4xlarge", "inf1.xlarge", "inf1.2xlarge",
-                 "inf1.6xlarge", "inf1.24xlarge", "inf2.xlarge", "inf2.8xlarge",
-     "inf2.24xlarge", "inf2.48xlarge", "p2.xlarge", "p2.8xlarge", "p2.16xlarge",
-     "p3.2xlarge", "p3.8xlarge", "p3.16xlarge", "p3dn.24xlarge", "p4d.24xlarge",
-  "p4de.24xlarge", "p5.4xlarge", "p5.48xlarge", "p5e.48xlarge", "p5en.48xlarge",
-   "p6-b200.48xlarge", "p6-b300.48xlarge", "p6e-gb200.36xlarge", "trn1.2xlarge",
-             "trn1.32xlarge", "trn1n.32xlarge", "trn2.3xlarge", "trn2.48xlarge",
-  "trn2u.48xlarge", "vt1.3xlarge", "vt1.6xlarge", "vt1.24xlarge", "cg1.4xlarge",
-        "hpc6a.48xlarge", "hpc6id.32xlarge", "hpc7a.12xlarge", "hpc7a.24xlarge",
-           "hpc7a.48xlarge", "hpc7a.96xlarge", "hpc7g.4xlarge", "hpc7g.8xlarge",
-                                             "hpc7g.16xlarge", "hpc8a.96xlarge"]
+          "g7.8xlarge", "g7.12xlarge", "g7.24xlarge", "g7.48xlarge", "g7.metal",
+    "g7e.2xlarge", "g7e.4xlarge", "g7e.8xlarge", "g7e.12xlarge", "g7e.24xlarge",
+    "g7e.48xlarge", "gr6.4xlarge", "gr6.8xlarge", "gr6f.4xlarge", "inf1.xlarge",
+                 "inf1.2xlarge", "inf1.6xlarge", "inf1.24xlarge", "inf2.xlarge",
+    "inf2.8xlarge", "inf2.24xlarge", "inf2.48xlarge", "p2.xlarge", "p2.8xlarge",
+      "p2.16xlarge", "p3.2xlarge", "p3.8xlarge", "p3.16xlarge", "p3dn.24xlarge",
+   "p4d.24xlarge", "p4de.24xlarge", "p5.4xlarge", "p5.48xlarge", "p5e.48xlarge",
+  "p5en.48xlarge", "p6-b200.48xlarge", "p6-b300.48xlarge", "p6e-gb200.36xlarge",
+              "trn1.2xlarge", "trn1.32xlarge", "trn1n.32xlarge", "trn2.3xlarge",
+                "trn2.48xlarge", "trn2u.48xlarge", "vt1.3xlarge", "vt1.6xlarge",
+             "vt1.24xlarge", "cg1.4xlarge", "hpc6a.48xlarge", "hpc6id.32xlarge",
+         "hpc7a.12xlarge", "hpc7a.24xlarge", "hpc7a.48xlarge", "hpc7a.96xlarge",
+           "hpc7g.4xlarge", "hpc7g.8xlarge", "hpc7g.16xlarge", "hpc8a.96xlarge"]
       --family              EC2 instance family.
                     [array] [choices: "general", "compute", "memory", "storage",
                                          "acceleratedComputing", "hpcOptimized"]
@@ -865,7 +865,7 @@ Options:
                 "ap-southeast-6", "ap-southeast-7", "ca-central-1", "ca-west-1",
        "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1", "eu-south-2",
           "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-                                      "me-south-1", "mx-central-1", "sa-east-1"]
+                         "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1"]
   -i, --instanceType        EC2 type
            [array] [choices: "a1.medium", "a1.large", "a1.xlarge", "a1.2xlarge",
         "a1.4xlarge", "a1.metal", "t1.micro", "t2.nano", "t2.micro", "t2.small",
@@ -1183,19 +1183,19 @@ Options:
        "g6.48xlarge", "g6e.xlarge", "g6e.2xlarge", "g6e.4xlarge", "g6e.8xlarge",
     "g6e.12xlarge", "g6e.16xlarge", "g6e.24xlarge", "g6e.48xlarge", "g6f.large",
          "g6f.xlarge", "g6f.2xlarge", "g6f.4xlarge", "g7.2xlarge", "g7.4xlarge",
-       "g7.8xlarge", "g7.12xlarge", "g7.24xlarge", "g7.48xlarge", "g7e.2xlarge",
-   "g7e.4xlarge", "g7e.8xlarge", "g7e.12xlarge", "g7e.24xlarge", "g7e.48xlarge",
-    "gr6.4xlarge", "gr6.8xlarge", "gr6f.4xlarge", "inf1.xlarge", "inf1.2xlarge",
-                 "inf1.6xlarge", "inf1.24xlarge", "inf2.xlarge", "inf2.8xlarge",
-     "inf2.24xlarge", "inf2.48xlarge", "p2.xlarge", "p2.8xlarge", "p2.16xlarge",
-     "p3.2xlarge", "p3.8xlarge", "p3.16xlarge", "p3dn.24xlarge", "p4d.24xlarge",
-  "p4de.24xlarge", "p5.4xlarge", "p5.48xlarge", "p5e.48xlarge", "p5en.48xlarge",
-   "p6-b200.48xlarge", "p6-b300.48xlarge", "p6e-gb200.36xlarge", "trn1.2xlarge",
-             "trn1.32xlarge", "trn1n.32xlarge", "trn2.3xlarge", "trn2.48xlarge",
-  "trn2u.48xlarge", "vt1.3xlarge", "vt1.6xlarge", "vt1.24xlarge", "cg1.4xlarge",
-        "hpc6a.48xlarge", "hpc6id.32xlarge", "hpc7a.12xlarge", "hpc7a.24xlarge",
-           "hpc7a.48xlarge", "hpc7a.96xlarge", "hpc7g.4xlarge", "hpc7g.8xlarge",
-                                             "hpc7g.16xlarge", "hpc8a.96xlarge"]
+          "g7.8xlarge", "g7.12xlarge", "g7.24xlarge", "g7.48xlarge", "g7.metal",
+    "g7e.2xlarge", "g7e.4xlarge", "g7e.8xlarge", "g7e.12xlarge", "g7e.24xlarge",
+    "g7e.48xlarge", "gr6.4xlarge", "gr6.8xlarge", "gr6f.4xlarge", "inf1.xlarge",
+                 "inf1.2xlarge", "inf1.6xlarge", "inf1.24xlarge", "inf2.xlarge",
+    "inf2.8xlarge", "inf2.24xlarge", "inf2.48xlarge", "p2.xlarge", "p2.8xlarge",
+      "p2.16xlarge", "p3.2xlarge", "p3.8xlarge", "p3.16xlarge", "p3dn.24xlarge",
+   "p4d.24xlarge", "p4de.24xlarge", "p5.4xlarge", "p5.48xlarge", "p5e.48xlarge",
+  "p5en.48xlarge", "p6-b200.48xlarge", "p6-b300.48xlarge", "p6e-gb200.36xlarge",
+              "trn1.2xlarge", "trn1.32xlarge", "trn1n.32xlarge", "trn2.3xlarge",
+                "trn2.48xlarge", "trn2u.48xlarge", "vt1.3xlarge", "vt1.6xlarge",
+             "vt1.24xlarge", "cg1.4xlarge", "hpc6a.48xlarge", "hpc6id.32xlarge",
+         "hpc7a.12xlarge", "hpc7a.24xlarge", "hpc7a.48xlarge", "hpc7a.96xlarge",
+           "hpc7g.4xlarge", "hpc7g.8xlarge", "hpc7g.16xlarge", "hpc8a.96xlarge"]
       --family              EC2 instance family.
                     [array] [choices: "general", "compute", "memory", "storage",
                                          "acceleratedComputing", "hpcOptimized"]

@@ -33,6 +33,7 @@ export const allRegions = [
   'me-south-1',
   'mx-central-1',
   'sa-east-1',
+  'sa-west-1',
 ] as const;
 
 export type Region = (typeof allRegions)[number];
@@ -72,6 +73,7 @@ export const defaultRegions: Region[] = [
   // 'me-south-1', // requires opt-in
   // 'mx-central-1', // requires opt-in
   'sa-east-1',
+  // 'sa-west-1', // requires opt-in
 ];
 
 export const regionNames: Record<Region, string> = {
@@ -109,4 +111,5 @@ export const regionNames: Record<Region, string> = {
   'me-south-1': 'Middle East (Bahrain)',
   'mx-central-1': 'Mexico (Central)',
   'sa-east-1': 'South America (Sao Paulo)',
+  'sa-west-1': 'South America (Chile)',
 };

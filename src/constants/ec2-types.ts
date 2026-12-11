@@ -1712,6 +1712,7 @@ export const allInstances = [
   'g7.12xlarge',
   'g7.24xlarge',
   'g7.48xlarge',
+  'g7.metal',
   'g7e.2xlarge',
   'g7e.4xlarge',
   'g7e.8xlarge',
