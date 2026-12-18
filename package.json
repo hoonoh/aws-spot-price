@@ -73,7 +73,7 @@
     "@types/prompts": "2.4.9",
     "@types/yargs": "17.0.35",
     "aws-sdk-client-mock": "4.1.0",
-    "commitizen": "4.3.2",
+    "commitizen": "6.1.0",
     "conventional-changelog-cli": "5.0.0",
     "cz-conventional-changelog": "3.3.0",
     "esbuild": "0.28.2",
