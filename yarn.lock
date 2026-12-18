@@ -10371,10 +10371,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-to-regexp@npm:8.4.2":
-  version: 8.4.2
-  resolution: "path-to-regexp@npm:8.4.2"
-  checksum: 10c0/05b115c49b47ad252ce05faa32930f643f23769c68b8bcfe78ad833545140c48bbffb3266986d6c8d5db13a64cf12e07e0d72d9882cab830efeefa553533ebaf
+"path-to-regexp@npm:9.0.1":
+  version: 9.0.1
+  resolution: "path-to-regexp@npm:9.0.1"
+  checksum: 10c0/3df8372412efa8a000031b2bb31abb05c49b5c4116ccd5bc99fb7c764a67693c1e94a0ccb1b20eb23783351fed5a03d3e8ec7d0e898d38134138aa2446eba950
   languageName: node
   linkType: hard
 
